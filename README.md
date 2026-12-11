@@ -1,5 +1,6 @@
 # Dead Arena: Jungle Night
-
+Author - Abdullah yar
+Welcome
 A 3D zombie survival shooter that runs in the browser (Three.js). Your car crashed into a cursed jungle; survive 15 nights, lose one piece of your kit each night, and defeat the Monster on night 15 to drive back onto the road.
 
 ## How to play
